@@ -4,6 +4,7 @@ Hardware is based on the original project. There is a little modification of the
 Spice notation:
  
 `R1 1 0 200  
+
 C1 1 0 15pF  
 L1 1 2 0.82uH  
 C2 2 3 20pF  
