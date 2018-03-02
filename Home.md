@@ -15,8 +15,9 @@ C4 4 0 62pF
 RL 4 0 50
 
 ![](https://www.edn.com/ContentEETimes/Images/EDN/Design%20How-To/AD9851/Chebyshev%20low%20pass%20filter%2065%20MHz%20trap.jpg)
+
 ## Bluetooth
-Additional step is needed to change default baud rate from 9600 to 115200.
+Additional step is needed to change default baud rate from 9600 to 115200.  
 Connect the bluetooth module to PC via some USB/TTL uart converter. 
 Check if transmission works by typing "AT" command. The module should response "OK". Copy paste "AT+BAUDX8" to terminal this will set transmission to 115200bps. Set also name of the module: AT+NAMEmodulename
 
