@@ -19,8 +19,8 @@ RL 4 0 50
 ## Bluetooth
 Additional step is needed to change default baud rate from 9600 to 115200.  
 Connect the bluetooth module to PC via some USB/TTL uart converter.  
-Check if transmission works by typing "AT" command.   
-The module should response "OK".  
+Check if transmission works by typing `AT` command.   
+The module should response `OK`.  
 Copy paste `"AT+BAUDX8"` to terminal this will set transmission to 115200bps.  
 Set also name of the module: `AT+NAMEmodulename`
 
