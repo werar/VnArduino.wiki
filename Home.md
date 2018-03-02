@@ -3,22 +3,18 @@ Hardware is based on the original project. There is a little modification of the
 
 Spice notation:
  
-`R1 1 0 200
-C1 1 0 15pF`
-`L1 1 2 0.82uH`
-`C2 2 3 20pF`
-`L2 3 0 270nH`
-`L3 2 4 1uH`
-`C3 4 0 33pF`
-`L4 4 5 0.82uH `
+`R1 1 0 200  
+C1 1 0 15pF  
+L1 1 2 0.82uH  
+C2 2 3 20pF  
+L2 3 0 270nH  
+L3 2 4 1uH  
+C3 4 0 33pF  
+L4 4 5 0.82uH  
+C4 4 0 62pF  
+RL 4 0 50`  
 
-`C4 4 0 62pF`
-
-`RL 4 0 50`
-
-
-![jj](https://www.edn.com/ContentEETimes/Images/EDN/Design%20How-To/AD9851/Chebyshev%20low%20pass%20filter%2065%20MHz%20trap.jpg)
-
+![](https://www.edn.com/ContentEETimes/Images/EDN/Design%20How-To/AD9851/Chebyshev%20low%20pass%20filter%2065%20MHz%20trap.jpg)
 ## Bluetooth
 Additional step is needed to change default baud rate from 9600 to 115200.
 Connect the bluetooth module to PC via some USB/TTL uart converter. 
